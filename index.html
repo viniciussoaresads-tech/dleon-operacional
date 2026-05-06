@@ -1194,133 +1194,279 @@ body.dark .tag-implante  { background: #2a0d22; color: #e87ab5; }
     <div class="event-block" style="border-left: 3px solid #f59e0b;">
       <div class="event-header">
         <span style="font-size:12px; font-weight:700; color:#92400e; letter-spacing:.05em;">ESCOPO DE PRODUÇÃO — ATA DE STATUS</span>
-        <span style="font-size:11px; color:#aaa; margin-left:12px;">Dashboard Operacional D'Leon · Atualizado em 06/05/2026</span>
+        <span style="font-size:11px; color:#aaa; margin-left:12px;">Dashboard Operacional D'Leon · Jan–Abr 2026 · Atualizado em 06/05/2026</span>
       </div>
 
-      <div style="padding:0 0 12px 0; font-size:12px; color:#555; line-height:1.8;">
-        Este documento registra o estado atual do dashboard, o que foi concluído, o que está pendente e o motivo de cada pendência.
-        Objetivo: garantir que todos os stakeholders compreendam as limitações dos dados e os próximos passos necessários.
+      <div style="padding:0 0 16px 0; font-size:12px; color:#555; line-height:1.9;">
+        Este documento apresenta o escopo original solicitado para o dashboard, com o status atual de cada indicador e a justificativa para os itens que não puderam ser entregues.
+        Serve como referência para todos os stakeholders entenderem o que está disponível, o que está pendente e o que está fora do alcance do sistema atual.
       </div>
 
-      <!-- COMPLETO -->
-      <div style="margin-bottom:20px;">
-        <div style="font-size:11px; font-weight:700; color:#15803d; letter-spacing:.06em; margin-bottom:8px;">✓ CONCLUÍDO</div>
+      <!-- LEGENDA -->
+      <div style="display:flex; gap:20px; margin-bottom:18px; flex-wrap:wrap;">
+        <span style="font-size:11px;"><span style="color:#15803d; font-weight:700;">✓ Concluído</span> — dado disponível e populado no dashboard</span>
+        <span style="font-size:11px;"><span style="color:#15803d; font-weight:700;">✓ Parcial</span> — disponível apenas para parte do período</span>
+        <span style="font-size:11px;"><span style="color:#b45309; font-weight:700;">⏳ Pendente</span> — dado existe mas ainda não foi fornecido</span>
+        <span style="font-size:11px;"><span style="color:#6b7280; font-weight:700;">✗ Indisponível</span> — sistema não gera esse dado</span>
+      </div>
+
+      <!-- BLOCO FATURAMENTO -->
+      <div style="margin-bottom:24px;">
+        <div style="font-size:11px; font-weight:700; color:#1e40af; letter-spacing:.06em; margin-bottom:8px; padding:6px 10px; background:#eff6ff; border-radius:4px;">FATURAMENTO</div>
         <table>
           <thead>
-            <tr><th>Aba</th><th>Indicadores</th><th>Período</th></tr>
+            <tr><th>#</th><th>Indicador solicitado</th><th>Status</th><th>Justificativa</th></tr>
           </thead>
           <tbody>
             <tr>
-              <td><strong>Eventos</strong></td>
-              <td>Disparos, Leads, Marcações, Comparecimentos, Fechamentos, Faturamento — por evento (Protocolo Day, Lentes Day, Implante Day)</td>
-              <td>Jan–Abr 2026</td>
+              <td>1</td>
+              <td>Faturamento Bruto Total — Lentes, Protocolo, HOF, Outros</td>
+              <td style="color:#15803d; font-weight:600; white-space:nowrap;">✓ Concluído</td>
+              <td>Dados extraídos dos relatórios mensais "Marcação × Comparecimento × Fechamento por tag" do UNObject (jan–abr 2026)</td>
             </tr>
             <tr>
-              <td><strong>Faturamento</strong></td>
-              <td>Faturamento bruto por produto (Lentes, Protocolo, HOF, Outros), Avaliações Previstas, Comparecimentos, Qtd Vendas, % Conversão, Ticket Médio</td>
-              <td>Jan–Abr 2026</td>
+              <td>2</td>
+              <td>Faturamento Bruto — Implantes</td>
+              <td style="color:#15803d; font-weight:600; white-space:nowrap;">✓ Parcial</td>
+              <td>Disponível apenas para abril/2026. Nos meses de janeiro, fevereiro e março a tag "Implante" ainda não estava separada nos relatórios do UNObject. <strong>Ação necessária:</strong> exportar relatório por tag Implante para jan/fev/mar</td>
             </tr>
             <tr>
-              <td><strong>Leads</strong></td>
-              <td>Volume de mensagens, Avaliações marcadas e % conversão SDR — por produto (Lentes, Protocolo, HOF)</td>
-              <td>Jan–Abr 2026</td>
+              <td>3</td>
+              <td>Faturamento à vista</td>
+              <td style="color:#b45309; font-weight:600; white-space:nowrap;">⏳ Parcial</td>
+              <td>Extraído do relatório "Contas a Receber (Vendas)" do UNObject — disponível apenas para abril/2026 (R$ 872.610,51 — 26,5% do fat. bruto). <strong>Ação necessária:</strong> exportar o mesmo relatório para jan, fev e mar</td>
             </tr>
             <tr>
-              <td><strong>Avaliações</strong></td>
-              <td>Marcadas, Confirmadas (Ligação + WhatsApp), % Confirmação, Comparecimentos, % Comparecimento, Faltas, Remarcações, Desistências, Não contato, Resgate</td>
-              <td>Jan–Abr 2026</td>
+              <td>4</td>
+              <td>% do à vista em relação ao faturamento bruto</td>
+              <td style="color:#b45309; font-weight:600; white-space:nowrap;">⏳ Parcial</td>
+              <td>Calculado a partir do item 3 — disponível só para abril. Completa quando os PDFs de jan/fev/mar forem entregues</td>
             </tr>
             <tr>
-              <td><strong>Vendas</strong></td>
-              <td>Atividades de Follow-up por vendedor (ligações, reuniões, propostas, ativações)</td>
-              <td>Jan–Abr 2026</td>
+              <td>5</td>
+              <td>% do à vista em relação ao recebimento</td>
+              <td style="color:#b45309; font-weight:600; white-space:nowrap;">⏳ Parcial</td>
+              <td>Idem — disponível só para abril (73,3%). Depende dos PDFs de jan/fev/mar</td>
+            </tr>
+            <tr>
+              <td>6</td>
+              <td>Recebimento Líquido</td>
+              <td style="color:#b45309; font-weight:600; white-space:nowrap;">⏳ Parcial</td>
+              <td>Extraído do relatório "Contas a Receber" — disponível só para abril (R$ 1.190.401,89 — 36,1% do fat. bruto). Depende dos PDFs de jan/fev/mar</td>
+            </tr>
+            <tr>
+              <td>7</td>
+              <td>% do Recebimento Líquido em relação ao faturamento bruto</td>
+              <td style="color:#b45309; font-weight:600; white-space:nowrap;">⏳ Parcial</td>
+              <td>Idem — calculado a partir do item 6. Completa quando os PDFs de jan/fev/mar forem entregues</td>
             </tr>
           </tbody>
         </table>
-      </div>
-
-      <!-- PENDENTE -->
-      <div style="margin-bottom:20px;">
-        <div style="font-size:11px; font-weight:700; color:#b45309; letter-spacing:.06em; margin-bottom:8px;">⏳ PENDENTE — AGUARDANDO DADOS</div>
-        <table>
-          <thead>
-            <tr><th>Aba</th><th>Indicador</th><th>Motivo da Ausência</th><th>O que é necessário</th></tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><strong>Faturamento</strong></td>
-              <td>Faturamento à vista, % à vista / fat. bruto, % à vista / recebimento, Recebimento Líquido, % Rec. Líq. / fat. bruto</td>
-              <td>O relatório "Contas a Receber (Vendas)" do UNObject disponível cobre apenas abril/2026. Os meses de janeiro, fevereiro e março não foram exportados.</td>
-              <td>Exportar PDFs de "Contas a Receber (Vendas)" do UNObject para jan, fev e mar/2026</td>
-            </tr>
-            <tr>
-              <td><strong>Faturamento</strong></td>
-              <td>Implante: Avaliações Previstas, Comparecimentos, Qtd Vendas, Ticket Médio — Jan/Fev/Mar</td>
-              <td>A tag "Implante" não estava separada nos relatórios mensais de jan, fev e mar. Somente abril tinha a tag isolada.</td>
-              <td>Exportar relatório "Marcação × Comparecimento × Fechamento por tag" filtrado pela tag Implante para jan, fev e mar</td>
-            </tr>
-            <tr>
-              <td><strong>Leads</strong></td>
-              <td>Leads Implante — Jan/Fev/Mar</td>
-              <td>Mesma razão: tag Implante não separada nos meses anteriores a abril.</td>
-              <td>Mesmo relatório acima</td>
-            </tr>
-            <tr>
-              <td><strong>Vendas</strong></td>
-              <td>Quantidade de vendas fechadas por vendedor, Jan–Abr</td>
-              <td>Dados ainda não enviados. O sistema não fornece volume de orçamento por vendedor — apenas quantidade de fechamentos.</td>
-              <td>Enviar planilha ou extração com qtd de vendas por consultor, mês a mês</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-
-      <!-- FORA DO ESCOPO -->
-      <div style="margin-bottom:20px;">
-        <div style="font-size:11px; font-weight:700; color:#6b7280; letter-spacing:.06em; margin-bottom:8px;">✗ FORA DO ESCOPO — NÃO DISPONÍVEL</div>
-        <table>
-          <thead>
-            <tr><th>Indicador</th><th>Razão</th></tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>% de Leads Qualificados</td>
-              <td>O sistema (UNObject) não fornece essa métrica com percentual exato. Não existe relatório disponível.</td>
-            </tr>
-            <tr>
-              <td>Volume de orçamento atendido por vendedor</td>
-              <td>O sistema não registra o valor dos orçamentos apresentados por vendedor — apenas o número de vendas fechadas.</td>
-            </tr>
-            <tr>
-              <td>Confirmações de avaliação por procedimento</td>
-              <td>A planilha de confirmações registra o total diário, sem separação por tag/produto. Seria necessário um processo manual de categorização.</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-
-      <!-- OBSERVAÇÃO DE COERÊNCIA -->
-      <div style="background:#fffbeb; border:1px solid #fcd34d; border-radius:6px; padding:14px 16px; margin-bottom:20px;">
-        <div style="font-size:11px; font-weight:700; color:#92400e; margin-bottom:6px;">⚠ NOTA DE COERÊNCIA — RELATÓRIO DE CONTAS A RECEBER</div>
-        <div style="font-size:11px; color:#78350f; line-height:1.8;">
-          O faturamento bruto registrado no relatório "Contas a Receber" de abril (R$ 3.293.765) difere em ~R$ 832 mil do faturamento registrado no relatório "Marcação × Comparecimento × Fechamento" (R$ 4.126.590).
-          Isso pode ocorrer porque vendas pagas integralmente no ato (à vista no balcão) podem não gerar "conta a receber" no sistema, ou por diferença no critério de data de competência.
-          <strong>Os percentuais de à vista e recebimento serão calculados sobre a base do próprio relatório de Contas a Receber</strong>, garantindo consistência interna mesmo que o total absoluto divirja ligeiramente do faturamento bruto por produto.
+        <div style="background:#fffbeb; border:1px solid #fcd34d; border-radius:4px; padding:10px 14px; margin-top:10px; font-size:11px; color:#78350f; line-height:1.8;">
+          <strong>Nota técnica:</strong> O faturamento bruto no relatório "Contas a Receber" de abril (R$ 3.293.765) difere em ~R$ 832 mil do relatório "Marcação × Comparecimento × Fechamento" (R$ 4.126.590). Possível causa: vendas pagas integralmente no ato podem não gerar lançamento de "conta a receber" no UNObject. Os percentuais de à vista e recebimento são calculados sobre a base interna do próprio relatório de Contas a Receber para garantir consistência. Recomenda-se validação com o financeiro.
         </div>
       </div>
 
-      <!-- PRÓXIMOS PASSOS -->
-      <div>
-        <div style="font-size:11px; font-weight:700; color:#1d4ed8; letter-spacing:.06em; margin-bottom:8px;">→ PRÓXIMOS PASSOS</div>
+      <!-- BLOCO LEADS -->
+      <div style="margin-bottom:24px;">
+        <div style="font-size:11px; font-weight:700; color:#1e40af; letter-spacing:.06em; margin-bottom:8px; padding:6px 10px; background:#eff6ff; border-radius:4px;">LEADS</div>
         <table>
           <thead>
-            <tr><th>#</th><th>Ação</th><th>Responsável</th><th>Status</th></tr>
+            <tr><th>#</th><th>Indicador solicitado</th><th>Status</th><th>Justificativa</th></tr>
           </thead>
           <tbody>
-            <tr><td>1</td><td>Exportar PDFs "Contas a Receber" jan/fev/mar no UNObject</td><td>Operacional / Financeiro</td><td style="color:#b45309;">Pendente</td></tr>
-            <tr><td>2</td><td>Exportar relatório por tag Implante jan/fev/mar no UNObject</td><td>Operacional</td><td style="color:#b45309;">Pendente</td></tr>
-            <tr><td>3</td><td>Enviar planilha de fechamentos por consultor (jan–abr)</td><td>Comercial</td><td style="color:#b45309;">Pendente</td></tr>
-            <tr><td>4</td><td>Revisar divergência fat. bruto entre os dois relatórios UNObject</td><td>Financeiro</td><td style="color:#b45309;">Pendente</td></tr>
+            <tr>
+              <td>8</td>
+              <td>Leads — Lentes, Protocolo, HOF</td>
+              <td style="color:#15803d; font-weight:600; white-space:nowrap;">✓ Concluído</td>
+              <td>Volume de mensagens e avaliações marcadas por produto, jan–abr 2026</td>
+            </tr>
+            <tr>
+              <td>9</td>
+              <td>Leads — Implantes</td>
+              <td style="color:#15803d; font-weight:600; white-space:nowrap;">✓ Parcial</td>
+              <td>Disponível apenas para abril/2026. Nos meses anteriores a tag Implante não estava separada. <strong>Ação necessária:</strong> relatório por tag Implante jan/fev/mar no UNObject</td>
+            </tr>
+            <tr>
+              <td>10</td>
+              <td>% de Leads qualificados</td>
+              <td style="color:#6b7280; font-weight:600; white-space:nowrap;">✗ Indisponível</td>
+              <td>O UNObject não gera um relatório de qualificação de leads com percentual exato. Não existe critério automatizado de qualificação registrado no sistema atualmente</td>
+            </tr>
+            <tr>
+              <td>11</td>
+              <td>% de leads marcados — Conversão SDR</td>
+              <td style="color:#15803d; font-weight:600; white-space:nowrap;">✓ Concluído</td>
+              <td>Calculado como % de avaliações marcadas sobre o total de mensagens recebidas, por produto, jan–abr 2026</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- BLOCO AVALIAÇÕES -->
+      <div style="margin-bottom:24px;">
+        <div style="font-size:11px; font-weight:700; color:#1e40af; letter-spacing:.06em; margin-bottom:8px; padding:6px 10px; background:#eff6ff; border-radius:4px;">AVALIAÇÕES</div>
+        <table>
+          <thead>
+            <tr><th>#</th><th>Indicador solicitado</th><th>Status</th><th>Justificativa</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>12</td>
+              <td>Número de avaliações marcadas</td>
+              <td style="color:#15803d; font-weight:600; white-space:nowrap;">✓ Concluído</td>
+              <td>Extraído da planilha de confirmação de presença (jan–abr 2026). Total: 5.670 avaliações marcadas</td>
+            </tr>
+            <tr>
+              <td>13</td>
+              <td>Número de avaliações confirmadas</td>
+              <td style="color:#15803d; font-weight:600; white-space:nowrap;">✓ Concluído</td>
+              <td>Confirmadas via ligação + WhatsApp. Total: 3.331 (taxa média de 58,7%)</td>
+            </tr>
+            <tr>
+              <td>14</td>
+              <td>% de avaliações confirmadas</td>
+              <td style="color:#15803d; font-weight:600; white-space:nowrap;">✓ Concluído</td>
+              <td>Calculado mês a mês: jan 51,6% → fev 57,1% → mar 71,7% → abr 55,8%</td>
+            </tr>
+            <tr>
+              <td>15</td>
+              <td>% de comparecimento pelo total de avaliações marcadas</td>
+              <td style="color:#15803d; font-weight:600; white-space:nowrap;">✓ Concluído</td>
+              <td>Calculado cruzando comparecimentos (aba Faturamento) com marcações (planilha). Média: 47,0%</td>
+            </tr>
+            <tr>
+              <td>16</td>
+              <td>% de comparecimento em relação ao total de confirmados</td>
+              <td style="color:#15803d; font-weight:600; white-space:nowrap;">✓ Concluído</td>
+              <td>Calculado mês a mês. Média: 80,0% — indica que 1 em cada 5 confirmados não comparece</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- BLOCO VENDAS -->
+      <div style="margin-bottom:24px;">
+        <div style="font-size:11px; font-weight:700; color:#1e40af; letter-spacing:.06em; margin-bottom:8px; padding:6px 10px; background:#eff6ff; border-radius:4px;">VENDAS</div>
+        <table>
+          <thead>
+            <tr><th>#</th><th>Indicador solicitado</th><th>Status</th><th>Justificativa</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>17</td>
+              <td>Número de vendas fechadas (total)</td>
+              <td style="color:#15803d; font-weight:600; white-space:nowrap;">✓ Concluído</td>
+              <td>Disponível na aba Faturamento, por produto e por mês (jan–abr 2026)</td>
+            </tr>
+            <tr>
+              <td>18</td>
+              <td>Número de vendas por vendedor</td>
+              <td style="color:#b45309; font-weight:600; white-space:nowrap;">⏳ Pendente</td>
+              <td>Dado existe no sistema mas ainda não foi exportado/enviado. <strong>Ação necessária:</strong> equipe comercial enviar extração de qtd de fechamentos por consultor, mês a mês (jan–abr)</td>
+            </tr>
+            <tr>
+              <td>19</td>
+              <td>% de conversão por vendedor</td>
+              <td style="color:#6b7280; font-weight:600; white-space:nowrap;">✗ Indisponível</td>
+              <td>O sistema não registra o número de orçamentos apresentados por vendedor, apenas o número de vendas fechadas. Sem o denominador (orçamentos atendidos) não é possível calcular a taxa de conversão individual</td>
+            </tr>
+            <tr>
+              <td>20</td>
+              <td>Número de atividades de Follow-up por vendedor</td>
+              <td style="color:#15803d; font-weight:600; white-space:nowrap;">✓ Concluído</td>
+              <td>Populado na aba Vendas: ligações, mensagens, reuniões, propostas e ativações por consultor, jan–abr 2026</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- BLOCO EVENTOS -->
+      <div style="margin-bottom:24px;">
+        <div style="font-size:11px; font-weight:700; color:#1e40af; letter-spacing:.06em; margin-bottom:8px; padding:6px 10px; background:#eff6ff; border-radius:4px;">EVENTOS (Protocolo Day · Lentes Day · Implante Day)</div>
+        <table>
+          <thead>
+            <tr><th>#</th><th>Indicador solicitado</th><th>Status</th><th>Justificativa</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>21</td>
+              <td>Número de disparos para captação interna</td>
+              <td style="color:#15803d; font-weight:600; white-space:nowrap;">✓ Concluído</td>
+              <td>Populado por evento: Protocolo Day, Lentes Day e Implante Day — jan–abr 2026</td>
+            </tr>
+            <tr>
+              <td>22</td>
+              <td>Número de leads por captação externa (anúncio)</td>
+              <td style="color:#15803d; font-weight:600; white-space:nowrap;">✓ Concluído</td>
+              <td>Populado por evento com leads gerados via Meta Ads em cada data de evento</td>
+            </tr>
+            <tr>
+              <td>23</td>
+              <td>Número de marcações por captação interna e externa</td>
+              <td style="color:#15803d; font-weight:600; white-space:nowrap;">✓ Concluído</td>
+              <td>Total de marcações por evento disponível na aba Eventos</td>
+            </tr>
+            <tr>
+              <td>24</td>
+              <td>Número de confirmados por evento</td>
+              <td style="color:#6b7280; font-weight:600; white-space:nowrap;">✗ Não aplicável</td>
+              <td>Após alinhamento com a equipe, concluiu-se que as confirmações por evento específico entram na média geral da aba Avaliações — não há necessidade de segmentação por data de evento</td>
+            </tr>
+            <tr>
+              <td>25</td>
+              <td>Número de comparecimentos por evento</td>
+              <td style="color:#15803d; font-weight:600; white-space:nowrap;">✓ Concluído</td>
+              <td>Populado por evento na aba Eventos</td>
+            </tr>
+            <tr>
+              <td>26</td>
+              <td>Número de fechamentos por evento</td>
+              <td style="color:#15803d; font-weight:600; white-space:nowrap;">✓ Concluído</td>
+              <td>Populado por evento na aba Eventos</td>
+            </tr>
+            <tr>
+              <td>27</td>
+              <td>Faturamento total por evento</td>
+              <td style="color:#15803d; font-weight:600; white-space:nowrap;">✓ Concluído</td>
+              <td>Populado por evento na aba Eventos. Total acumulado jan–abr: Protocolo Day R$ 607.979 · Lentes Day R$ 867.020 · Implante Day R$ 452.990</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- PRÓXIMOS PASSOS -->
+      <div style="background:#f0fdf4; border:1px solid #86efac; border-radius:6px; padding:14px 16px;">
+        <div style="font-size:11px; font-weight:700; color:#15803d; margin-bottom:10px; letter-spacing:.04em;">→ AÇÕES NECESSÁRIAS PARA COMPLETAR O DASHBOARD</div>
+        <table>
+          <thead>
+            <tr><th>#</th><th>Ação</th><th>Onde</th><th>Responsável</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>A</td>
+              <td>Exportar relatório "Contas a Receber (Vendas)" para jan, fev e mar/2026</td>
+              <td>UNObject → Financeiro → Contas a Receber</td>
+              <td>Financeiro / Operacional</td>
+            </tr>
+            <tr>
+              <td>B</td>
+              <td>Exportar relatório "Marcação × Comparecimento × Fechamento" filtrado pela tag Implante para jan, fev e mar/2026</td>
+              <td>UNObject → Relatórios → por Tag</td>
+              <td>Operacional</td>
+            </tr>
+            <tr>
+              <td>C</td>
+              <td>Enviar quantidade de vendas fechadas por consultor, mês a mês (jan–abr)</td>
+              <td>CRM / Planilha comercial</td>
+              <td>Comercial</td>
+            </tr>
+            <tr>
+              <td>D</td>
+              <td>Investigar divergência de ~R$ 832 mil entre os relatórios de faturamento do UNObject</td>
+              <td>UNObject → Financeiro</td>
+              <td>Financeiro</td>
+            </tr>
           </tbody>
         </table>
       </div>
